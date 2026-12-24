@@ -6,7 +6,7 @@ It's an experiment, not a product. I built it to learn how multi-agent loops fai
 
 ## What's in it
 
-- **Model fallback:** Gemini, Mistral, Groq, OpenRouter, then a local model on Apple Silicon ([model_router.py](model_router.py)).
+- **Model fallback:** Gemini, Mistral, Groq, OpenRouter, then a local model on Apple Silicon ([orchestrator.py](orchestrator.py)).
 - **Agent roles:** planner, developer, reviewer and researcher, defined in [config/agents.yaml](config/agents.yaml).
 - **Tool sandbox:** file paths are checked against the workspace, and Python runs in a separate virtual environment ([sandbox/](sandbox/)). This is not a container or a VM.
 - **Human in the loop:** agents can stop and ask a person through `ask_human`.
